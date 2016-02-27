@@ -7,11 +7,18 @@ familiar with regular expressions or such.
 The tool works on files as well as folders, but always processes them one type at a time. 
 It goes through the list of files (or folders), following the alphabetical order, and renames each 
 according to the rules defined by the user.
- The first tab, "Separate files for r/v", is designed to batch rename files or folder where 
+
+The first tab, "Separate files for r/v", is designed to batch rename files or folder where 
 each file or folder represents a single face of a folio, recto or verso. 
+
+![Screen capture of the first tab](http://ciham-digital.huma-num.fr/foliorename/folioBatchRenamer_01.jpg)
+
 The second tab, "Single file for r/v", is designed to batch rename files or folders where each 
 file or folder represents the full view of an open manuscript, with the verso of a folio and 
 the recto of the following.
+
+![Screen capture of the second tab](http://ciham-digital.huma-num.fr/foliorename/folioBatchRenamer_02.jpg)
+
 The rules define: 
 *  whether the files or the folders should be renamed
 *  if a "prefix" should be added to the new file/folder name (e.g.: "Paris, BnF, lat. 16480, fol. ")
