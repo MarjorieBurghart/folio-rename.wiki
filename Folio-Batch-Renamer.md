@@ -29,8 +29,8 @@ to your files / folders.
 This application is in beta-test mode, do not use it on important material without making 
 a copy of your files.  Generally, use at your own risk.
 
-Project manager: Marjorie Burghart, EHESS - CIHAM UMR 5648 <marjorie.burghart@ehess.fr>
-February 2015
+Project manager: Marjorie Burghart, CNRS - CIHAM UMR 5648 <marjorie.burghart@ehess.fr>
+February 2016
 
 This source code makes use of and modifies the code of the "batchfilerenametool" application 
 (https://code.google.com/p/batchfilerenametool/) by CharCheng Mun and Cheong Wee Lau (August 2009)
