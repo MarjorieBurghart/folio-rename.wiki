@@ -1,7 +1,7 @@
 _Folio Batch Renamer_ is designed to help users who need to batch rename files, typically pictures, according 
 to the fashion used for manuscript material, i.e. where the same folio number appears twice, typically
 followed by an indication of "recto" or "verso" side. Although rather trivial, this operation is 
-not easily performed  with traditional batch rename tools, especially for people who are not specially 
+not easily performed  with traditional batch renaming tools, especially for people who are not
 familiar with regular expressions or such.
 
 The tool works on files as well as folders, but always processes them one type at a time. 
